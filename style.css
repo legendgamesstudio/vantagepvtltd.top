@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e6f1f8;color:#0d2a42;font:17px/1.6 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:#c8431a}a:focus-visible{outline:3px solid #c8431a;outline-offset:3px}
+h1,h2,h3,.brand{font-family:"Trebuchet MS","Segoe UI",Verdana,sans-serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:0 0 .4em}h2{font-size:1.7rem;margin:0 0 .8em}h3{font-size:1.25rem;margin:0}
+.top{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.brand{font-size:1.45rem;font-weight:700;color:#0d2a42;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{color:#0d2a42;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:#c8431a}
+main{padding-top:40px;padding-bottom:72px;min-height:60vh}section{margin-bottom:72px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.lead{font-size:1.2rem;max-width:36em;color:#45637a;margin:0 0 1.5em}
+.icons{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.icons.n1{grid-template-columns:1fr}.icons.n3{grid-template-columns:repeat(3,1fr)}.icons.n3 a:first-child{grid-area:span 2/span 2}.icons.n5{grid-template-columns:repeat(6,1fr)}.icons.n5 a{grid-column:span 2}.icons.n5 a:nth-child(-n+2){grid-column:span 3}
+.icons img,.game img{display:block;border-radius:18px;background:#bcd6e6}.icons img{width:100%;height:auto}
+.btn{display:inline-block;background:#c8431a;color:#ffffff;font-weight:600;text-decoration:none;padding:11px 20px;border-radius:18px}.btn:hover{filter:brightness(1.08)}
+.games{display:grid;gap:16px}
+.game{display:flex;gap:22px;align-items:flex-start;background:#ffffff;border:1px solid #bcd6e6;border-radius:18px;padding:22px}.game img{width:96px;height:96px;flex:none}.game p{margin:.5em 0 1em;max-width:60ch}
+.cat,.game .cat{color:#45637a;margin:.2em 0;font-size:.95rem}
+.about p{max-width:62ch}.text{max-width:70ch}.text h1{font-size:clamp(2rem,5vw,3rem)}.text h2{font-size:1.3rem;margin:2em 0 .5em}
+.contact{display:grid;gap:0;margin:0 0 32px;max-width:720px}.contact div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:16px 0;border-top:1px solid #bcd6e6}dt{color:#45637a}dd{margin:0;overflow-wrap:anywhere}
+footer{border-top:1px solid #bcd6e6;padding:32px 0;font-size:.95rem}.foot{display:flex;flex-wrap:wrap;gap:20px 56px}.foot div{max-width:340px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:32px}section{margin-bottom:52px}}
+@media(max-width:480px){.game{flex-direction:column;gap:14px}.contact div{grid-template-columns:1fr;gap:2px}}
